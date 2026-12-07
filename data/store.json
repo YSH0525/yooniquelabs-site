@@ -14,7 +14,7 @@
     "pdf-mobile": {"group":"기록","blurb":"PDF를 고르면, 바로 읽기.","chips":["광고 없음","로그인 없음","읽기 전용"],"updated":"2026-10-30","shots":2},
     "ssukssuk": {"group":"학습","blurb":"우리 아기 첫 낱말, 보고 듣고 하나씩.","chips":["낱말카드 192장","광고 없음","오프라인"],"updated":"2026-09-25","shots":4},
     "sangsik": {"group":"학습","blurb":"하루 10문제, 아는 즐거움.","chips":["900문항","광고·결제 없음","오프라인"],"updated":"2026-09-22","shots":4},
-    "history-study": {"group":"학습","blurb":"한국사, 오늘 할 만큼 한 걸음씩.","chips":["개념 73개","문제 162개","계정 없음"],"updated":"2026-10-06","shots":4},
+    "history-study": {"group":"학습","blurb":"한능검, 흐름부터 빈출까지 한 번에.","chips":["개념 130개","문제 479개","계정 없음"],"updated":"2026-10-06","shots":6},
     "stabpirate": {"group":"게임","blurb":"해적이 튀어나오면, 당첨!","chips":["QR로 입장","설치 없이 참가","팀전"],"updated":"2026-09-30","shots":4},
     "crocteeth": {"group":"게임","blurb":"콱! 물리면 벌칙.","chips":["QR로 입장","AI 봇","전면광고 없음"],"updated":"2026-09-30","shots":4},
     "penguinice": {"group":"게임","blurb":"톡톡 두드리다, 펭귄이 풍덩.","chips":["QR로 입장","최대 6명","AI 봇"],"updated":"2026-10-05","shots":4},
